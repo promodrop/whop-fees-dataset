@@ -1,6 +1,9 @@
-# Whop seller fees (snapshot, 27 October 2026)
+# Whop seller fees (dated snapshots, latest 8 December 2026)
 
-A small, dated table of the seller fees Whop publishes on its official fees page (https://docs.whop.com/fees), copied by hand on 27 October 2026. It is meant for creators comparing what they keep from a sale, and for anyone tracking how Whop's pricing changes over time. Each new snapshot is added as a new dated file; old files are never edited.
+A small, dated table of the seller fees Whop publishes on its official fees page (https://docs.whop.com/fees), copied by hand. Snapshots so far: 27 October 2026 (`whop-fees-2026-10-27.csv`) and 8 December 2026 (`whop-fees-2026-12-08.csv`). It is meant for creators comparing what they keep from a sale, and for anyone tracking how Whop's pricing changes over time. Each new snapshot is added as a new dated file; old files are never edited.
+
+## What changed between snapshots
+Between 27 October and 8 December 2026 the headline rates did not move: card processing is still 2.7% + $0.30. The December page lists more lines than October's: ACH returned payments ($10) and ACH disputes ($25), SEPA Direct Debit returns (EUR 7.50) and disputes (EUR 20), early dispute alerts now named for both RDR and Ethoca, and the tax fee split into two rows (0.5% when you remit the tax yourself, 2% when Whop remits it). The page lists no separate platform fee.
 
 ## Columns
 - `category`: Whop's own grouping (Payments, Payouts, Fraud and security, Revenue optimization)
